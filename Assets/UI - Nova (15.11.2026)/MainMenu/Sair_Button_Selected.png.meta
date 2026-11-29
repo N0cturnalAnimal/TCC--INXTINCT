@@ -1,10 +1,25 @@
 fileFormatVersion: 2
-guid: 272dc6fa955b7834688ae26cade369dc
+guid: 1122ce9bd50f47b4cb8952e869f24aab
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7776789372664458108
-    second: UI_VSync_Button_0
+      213: 8906376583730002269
+    second: Sair_Button_Selected_0
+  - first:
+      213: -227685448747532683
+    second: Sair_Button_Selected_1
+  - first:
+      213: 7239377852558100385
+    second: Sair_Button_Selected_2
+  - first:
+      213: 4762091474711149123
+    second: Sair_Button_Selected_3
+  - first:
+      213: -5859324449713379322
+    second: Sair_Button_Selected_4
+  - first:
+      213: -7134113575179925713
+    second: Sair_Button_Selected_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -178,13 +193,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: UI_VSync_Button_0
+      name: Sair_Button_Selected_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1100
-        height: 280
+        x: 35
+        y: 109
+        width: 125
+        height: 103
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -193,8 +208,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4845d4dc44b431490800000000000000
-      internalID: -7776789372664458108
+      spriteID: d59751d905ec99b70800000000000000
+      internalID: 8906376583730002269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sair_Button_Selected_1
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 80
+        width: 99
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57eb0ea6a4917dcf0800000000000000
+      internalID: -227685448747532683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sair_Button_Selected_2
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 211
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a74e801dcf677460800000000000000
+      internalID: 7239377852558100385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sair_Button_Selected_3
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 80
+        width: 104
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34af21237f8561240800000000000000
+      internalID: 4762091474711149123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sair_Button_Selected_4
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 83
+        width: 87
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608a21ff47f7faea0800000000000000
+      internalID: -5859324449713379322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sair_Button_Selected_5
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 83
+        width: 88
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27cb1460898efc90800000000000000
+      internalID: -7134113575179925713
       vertices: []
       indices: 
       edges: []
@@ -213,7 +338,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      UI_VSync_Button_0: -7776789372664458108
+      Sair_Button_Selected_0: 8906376583730002269
+      Sair_Button_Selected_1: -227685448747532683
+      Sair_Button_Selected_2: 7239377852558100385
+      Sair_Button_Selected_3: 4762091474711149123
+      Sair_Button_Selected_4: -5859324449713379322
+      Sair_Button_Selected_5: -7134113575179925713
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

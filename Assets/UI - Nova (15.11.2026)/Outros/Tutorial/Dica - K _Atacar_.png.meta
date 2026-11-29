@@ -1,25 +1,10 @@
 fileFormatVersion: 2
-guid: a5e58600b4e90ed4ca0f406e4bec2a26
+guid: e2db20909c2301441bea5a5d42742513
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 13118736727458644
-    second: UI_Back_Button_0
-  - first:
-      213: -1192300609135570432
-    second: UI_Back_Button_1
-  - first:
-      213: -4508628418498906794
-    second: UI_Back_Button_2
-  - first:
-      213: 8249663233159524685
-    second: UI_Back_Button_3
-  - first:
-      213: -8814772447663963276
-    second: UI_Back_Button_4
-  - first:
-      213: -2110989935425793285
-    second: UI_Back_Button_5
+      213: 3723076954699190288
+    second: Dica - K _Atacar__0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -193,13 +178,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: UI_Back_Button_0
+      name: Dica - K _Atacar__0
       rect:
         serializedVersion: 2
-        x: 4
-        y: 53
-        width: 61
-        height: 51
+        x: 0
+        y: 0
+        width: 3628
+        height: 836
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -208,118 +193,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 453ca8aeb6b9e2000800000000000000
-      internalID: 13118736727458644
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: UI_Back_Button_1
-      rect:
-        serializedVersion: 2
-        x: 86
-        y: 53
-        width: 61
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0021efeb9e8147fe0800000000000000
-      internalID: -1192300609135570432
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: UI_Back_Button_2
-      rect:
-        serializedVersion: 2
-        x: 195
-        y: 31
-        width: 72
-        height: 98
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 655342357522e61c0800000000000000
-      internalID: -4508628418498906794
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: UI_Back_Button_3
-      rect:
-        serializedVersion: 2
-        x: 281
-        y: 29
-        width: 69
-        height: 75
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d41f2118001bc7270800000000000000
-      internalID: 8249663233159524685
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: UI_Back_Button_4
-      rect:
-        serializedVersion: 2
-        x: 357
-        y: 29
-        width: 57
-        height: 75
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 473c6195923aba580800000000000000
-      internalID: -8814772447663963276
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: UI_Back_Button_5
-      rect:
-        serializedVersion: 2
-        x: 423
-        y: 31
-        width: 76
-        height: 106
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bf2558696d144b2e0800000000000000
-      internalID: -2110989935425793285
+      spriteID: 010d94cb3c60ba330800000000000000
+      internalID: 3723076954699190288
       vertices: []
       indices: 
       edges: []
@@ -338,12 +213,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      UI_Back_Button_0: 13118736727458644
-      UI_Back_Button_1: -1192300609135570432
-      UI_Back_Button_2: -4508628418498906794
-      UI_Back_Button_3: 8249663233159524685
-      UI_Back_Button_4: -8814772447663963276
-      UI_Back_Button_5: -2110989935425793285
+      Dica - K _Atacar__0: 3723076954699190288
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
