@@ -377,7 +377,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -845,7 +845,7 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: 21300000, guid: 192dfa26d160e1b4181f0045589c4407, type: 3}
+    m_HighlightedSprite: {fileID: 21300000, guid: 1122ce9bd50f47b4cb8952e869f24aab, type: 3}
     m_PressedSprite: {fileID: 0}
     m_SelectedSprite: {fileID: 0}
     m_DisabledSprite: {fileID: 0}
@@ -880,7 +880,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 0d4cd8766c862004190435cd264cb4a8, type: 3}
+  m_Sprite: {fileID: 21300000, guid: d21555f44e93ddb42a1556b8d9401fce, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1297,7 +1297,7 @@ SpriteRenderer:
   m_Size: {x: 49.4, y: 43.211716}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
 --- !u!4 &592692227
 Transform:
@@ -2342,7 +2342,7 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: 21300000, guid: 172159acc38585f4ba3debe7a8d956fb, type: 3}
+    m_HighlightedSprite: {fileID: 21300000, guid: 26a4c7fecd45a4949b6b2b06ff8d2f2d, type: 3}
     m_PressedSprite: {fileID: 0}
     m_SelectedSprite: {fileID: 0}
     m_DisabledSprite: {fileID: 0}
@@ -2389,7 +2389,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 267f58f9603deff49b93edb4a91331df, type: 3}
+  m_Sprite: {fileID: 21300000, guid: f93fb664a5622cc469977737e2088b6e, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2474,7 +2474,7 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: 21300000, guid: aaebec8b97ebbc64fb0dfb2ae48d2923, type: 3}
+    m_HighlightedSprite: {fileID: 21300000, guid: 967a9c59f4896e942ad16174b144f569, type: 3}
     m_PressedSprite: {fileID: 0}
     m_SelectedSprite: {fileID: 0}
     m_DisabledSprite: {fileID: 0}
@@ -2521,7 +2521,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: bc71002219f0d6e43a05cac32a6be79a, type: 3}
+  m_Sprite: {fileID: 21300000, guid: fa7499fc092a2da448a8f85bf765c643, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -4405,7 +4405,7 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: 21300000, guid: 172159acc38585f4ba3debe7a8d956fb, type: 3}
+    m_HighlightedSprite: {fileID: 21300000, guid: 26a4c7fecd45a4949b6b2b06ff8d2f2d, type: 3}
     m_PressedSprite: {fileID: 0}
     m_SelectedSprite: {fileID: 0}
     m_DisabledSprite: {fileID: 0}
@@ -4452,7 +4452,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 267f58f9603deff49b93edb4a91331df, type: 3}
+  m_Sprite: {fileID: 21300000, guid: f93fb664a5622cc469977737e2088b6e, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -4670,7 +4670,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -4773,8 +4773,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -43}
-  m_SizeDelta: {x: 562.9414, y: 690.3617}
+  m_AnchoredPosition: {x: 0, y: -23}
+  m_SizeDelta: {x: 1232.6398, y: 436.1227}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1924900763
 MonoBehaviour:
@@ -4849,7 +4849,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 1085.6384, y: 859.8289}
+  m_SizeDelta: {x: 1057.0024, y: 859.8289}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1978020539
 MonoBehaviour:
@@ -5107,7 +5107,7 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: 21300000, guid: 192dfa26d160e1b4181f0045589c4407, type: 3}
+    m_HighlightedSprite: {fileID: 21300000, guid: 1122ce9bd50f47b4cb8952e869f24aab, type: 3}
     m_PressedSprite: {fileID: 0}
     m_SelectedSprite: {fileID: 0}
     m_DisabledSprite: {fileID: 0}
@@ -5154,7 +5154,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 0d4cd8766c862004190435cd264cb4a8, type: 3}
+  m_Sprite: {fileID: 21300000, guid: d21555f44e93ddb42a1556b8d9401fce, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

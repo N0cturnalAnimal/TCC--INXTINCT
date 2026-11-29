@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: d8a53129788e3df4ab77d72e06b1c167
+guid: 7d8940a83f079f04c8b577d0c0b681bf
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8361296213647737555
-    second: "Retn\xE2gulo Opacidade - UI_0"
+      213: 4527453418874310864
+    second: UI_Options_Background_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -178,12 +178,12 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Retn\xE2gulo Opacidade - UI_0"
+      name: UI_Options_Background_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 4940
+        width: 7680
         height: 4320
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -193,8 +193,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3d2ca443b9a490470800000000000000
-      internalID: 8361296213647737555
+      spriteID: 0d09121a5eeb4de30800000000000000
+      internalID: 4527453418874310864
       vertices: []
       indices: 
       edges: []
@@ -213,7 +213,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "Retn\xE2gulo Opacidade - UI_0": 8361296213647737555
+      UI_Options_Background_0: 4527453418874310864
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
