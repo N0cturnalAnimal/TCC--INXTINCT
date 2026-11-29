@@ -1,6 +1,6 @@
 
 using UnityEngine;
-using UnityEngine.Playables;
+using UnityEngine.Video;
 using System.Collections.Generic;
 
 public class SpawnDogsOnTrigger : MonoBehaviour
@@ -16,11 +16,11 @@ public class SpawnDogsOnTrigger : MonoBehaviour
     [Header("Referências")]
     public FinishPoint finishPoint;
     public ChaseMusicController musicController;
-    public PlayableDirector cutscene;
     public Transform visual;
 
-    [Header("Câmera da Cutscene")]
-    public GameObject cutsceneCamera;
+    [Header("Vídeo da Cutscene")]
+    public VideoPlayer videoPlayer;
+    public GameObject videoScreen;
 
     private bool activated = false;
     private bool isPlayingCutscene = false;
@@ -41,22 +41,34 @@ public class SpawnDogsOnTrigger : MonoBehaviour
             originalVisualLocalPosition = visual.localPosition;
         else
             Debug.LogError("Visual da onça não foi atribuído!", this);
+
+        if (videoScreen != null)
+            videoScreen.SetActive(false);
+    }
+
+        private void Update()
+    {
+        if (isPlayingCutscene && Input.GetKeyDown(KeyCode.Escape))
+        {
+            videoPlayer.Stop();
+            OnVideoFinished(null);
+        }
     }
 
     private void OnEnable()
     {
         PlayerRespawn.OnPlayerRespawned += ResetPack;
 
-        if (cutscene != null)
-            cutscene.stopped += OnCutsceneFinished;
+        if (videoPlayer != null)
+            videoPlayer.loopPointReached += OnVideoFinished;
     }
 
     private void OnDisable()
     {
         PlayerRespawn.OnPlayerRespawned -= ResetPack;
 
-        if (cutscene != null)
-            cutscene.stopped -= OnCutsceneFinished;
+        if (videoPlayer != null)
+            videoPlayer.loopPointReached -= OnVideoFinished;
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -89,21 +101,30 @@ public class SpawnDogsOnTrigger : MonoBehaviour
             playerRB.constraints = RigidbodyConstraints2D.FreezeAll;
         }
 
-        if (cutscene != null)
-            cutscene.Play();
+        if (videoPlayer != null)
+        {
+            if (videoScreen != null)
+                videoScreen.SetActive(true);
+
+            videoPlayer.Stop();
+            videoPlayer.Play();
+        }
         else
-            OnCutsceneFinished(null);
+        {
+            Debug.LogError("Video Player não foi atribuído!", this);
+            OnVideoFinished(null);
+        }
     }
 
-    private void OnCutsceneFinished(PlayableDirector director)
+    private void OnVideoFinished(VideoPlayer source)
     {
         if (!isPlayingCutscene)
             return;
 
         isPlayingCutscene = false;
 
-        if (cutsceneCamera != null)
-            cutsceneCamera.SetActive(false);
+        if (videoScreen != null)
+            videoScreen.SetActive(false);
 
         foreach (GameObject dog in cutsceneDogs)
         {
@@ -172,11 +193,11 @@ public class SpawnDogsOnTrigger : MonoBehaviour
     {
         isPlayingCutscene = false;
 
-        if (cutscene != null && cutscene.state == PlayState.Playing)
-            cutscene.Stop();
+        if (videoPlayer != null)
+            videoPlayer.Stop();
 
-        if (cutsceneCamera != null)
-            cutsceneCamera.SetActive(false);
+        if (videoScreen != null)
+            videoScreen.SetActive(false);
 
         if (visual != null)
             visual.localPosition = originalVisualLocalPosition;

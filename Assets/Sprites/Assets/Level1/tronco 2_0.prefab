@@ -207,6 +207,7 @@ GameObject:
   - component: {fileID: 2612871068804756703}
   - component: {fileID: 3397094399492687916}
   - component: {fileID: 7210263261166686970}
+  - component: {fileID: 1488923186921655563}
   m_Layer: 0
   m_Name: tronco 2_0
   m_TagString: Untagged
@@ -678,3 +679,56 @@ PolygonCollider2D:
       - {x: -9.16288, y: -2.3457906}
       - {x: -9.036106, y: -2.2766411}
   m_UseDelaunayMesh: 1
+--- !u!114 &1488923186921655563
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4546506242906794641}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.ShadowCaster2D
+  m_ShadowGroup: 0
+  m_Priority: 1
+  m_ComponentVersion: 5
+  m_HasRenderer: 1
+  m_UseRendererSilhouette: 1
+  m_CastsShadows: 1
+  m_SelfShadows: 0
+  m_AlphaCutoff: 0.1
+  m_ApplyToSortingLayers: 156b73966d7b8bd99128d13d000000000316498433958a77
+  m_ShapePath:
+  - {x: -11.226501, y: -2.795, z: 0}
+  - {x: -11.226501, y: 2.795, z: 0}
+  - {x: 11.22644, y: 2.795, z: 0}
+  - {x: 11.22644, y: -2.795, z: 0}
+  m_ShapePathHash: 0
+  m_InstanceId: 0
+  m_ShadowShape2DComponent: {fileID: 7210263261166686970}
+  m_ShadowShape2DProvider:
+    rid: 1735012426783654189
+  m_ShadowCastingSource: 2
+  m_ShadowMesh:
+    m_Mesh: {fileID: 0}
+    m_LocalBounds:
+      m_Center: {x: 0.072387695, y: 0.0524292, z: 0}
+      m_Extent: {x: 11.031906, y: 2.6396332, z: 0}
+    m_EdgeProcessing: 1
+    m_TrimEdge: 0.1
+    m_FlipX: 0
+    m_FlipY: 0
+    m_InitialTrim: 0.1
+  m_CastingOption: 1
+  m_PreviousTrimEdge: 0.1
+  m_PreviousEdgeProcessing: 1
+  m_PreviousShadowCastingSource: 2
+  m_PreviousShadowShape2DSource: {fileID: 2612871068804756703}
+  references:
+    version: 2
+    RefIds:
+    - rid: 1735012426783654189
+      type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data: 
