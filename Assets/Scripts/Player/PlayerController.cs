@@ -31,6 +31,8 @@ public class PlayerController : MonoBehaviour
 
     public AudioSource meowSource;
     private PlayerAudio playerAudio;
+    [Header("Som de Ataque")]
+    public AudioSource attackAudio;
 
     private Animator animator;
 
@@ -166,6 +168,16 @@ public class PlayerController : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.M))
             Meow();
+
+        if (Input.GetKeyDown(KeyCode.K) &&
+    state != PlayerEnum.Climbing &&
+    state != PlayerEnum.Carrying)
+{
+    animator.SetTrigger("Attack");
+
+    if (attackAudio != null)
+        attackAudio.Play();
+}
 
         float horizontalInput = Input.GetAxis("Horizontal");
 
@@ -585,4 +597,20 @@ public class PlayerController : MonoBehaviour
             animator.SetBool("isMoving", false);
         }
     }
+
+    public void EnableAttackHitbox()
+{
+    AttackHitbox hitbox = GetComponentInChildren<AttackHitbox>();
+
+    if (hitbox != null)
+        hitbox.EnableHitbox();
+}
+
+public void DisableAttackHitbox()
+{
+    AttackHitbox hitbox = GetComponentInChildren<AttackHitbox>();
+
+    if (hitbox != null)
+        hitbox.DisableHitbox();
+}
 }

@@ -23,7 +23,10 @@ public class PlayerRespawn : MonoBehaviour
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-        animator = GetComponentInChildren<Animator>();
+        Transform visual = transform.Find("CutsceneOffset/Visual");
+
+        if (visual != null)
+            animator = visual.GetComponent<Animator>();
 
         oLife = life;
     }

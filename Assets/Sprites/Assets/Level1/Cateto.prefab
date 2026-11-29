@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 3249057210306614960}
   - component: {fileID: 2945184900185456856}
   - component: {fileID: 7469425958262668230}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Holdable
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -152,7 +152,7 @@ GameObject:
   - component: {fileID: 2748520230309924801}
   - component: {fileID: 1515528194438293715}
   - component: {fileID: 9157774981586226423}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cateto
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -324,7 +324,12 @@ MonoBehaviour:
   distanceToReturn: 25
   following: 0
   speed: 4
-  damage: 5
+  maxHealth: 8
+  damage: 3
+  idleAudio: {fileID: 0}
+  runningAudio: {fileID: 0}
+  isTemplate: 0
+  damageAudio: {fileID: 0}
 --- !u!95 &9157774981586226423
 Animator:
   serializedVersion: 7
