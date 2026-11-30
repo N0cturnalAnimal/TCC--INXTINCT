@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 1210645226845773128}
   - component: {fileID: 2131348654540954909}
   - component: {fileID: 7945901086373712429}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Casas_Puxadinho
   m_TagString: Untagged
   m_Icon: {fileID: 0}

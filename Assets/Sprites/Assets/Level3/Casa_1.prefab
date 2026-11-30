@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 721106453562278840}
   - component: {fileID: 1349467861875049991}
   - component: {fileID: 6613911784857076475}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Casa_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}

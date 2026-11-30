@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 5389690349771180582}
   - component: {fileID: 1736522741863756741}
   - component: {fileID: 2305087915682897820}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: muro 1_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}

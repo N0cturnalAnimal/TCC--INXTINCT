@@ -6776,7 +6776,7 @@ GameObject:
   - component: {fileID: 436445245}
   - component: {fileID: 436445244}
   - component: {fileID: 436445243}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: muro 1_0 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18140,7 +18140,7 @@ GameObject:
   - component: {fileID: 1093196701}
   - component: {fileID: 1093196700}
   - component: {fileID: 1093196699}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: muro 1_0 (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21960,7 +21960,7 @@ GameObject:
   - component: {fileID: 1314984320}
   - component: {fileID: 1314984319}
   - component: {fileID: 1314984318}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: muro 1_0 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
