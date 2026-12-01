@@ -174,10 +174,7 @@ TextureImporter:
     outline: []
     customData: 
     physicsShape:
-    - - {x: 864, y: -290}
-      - {x: 693, y: -257}
-      - {x: 858, y: 186}
-      - {x: 748, y: 351}
+    - - {x: 748, y: 351}
       - {x: 410, y: 227}
       - {x: -349, y: -139}
       - {x: -655, y: -389}

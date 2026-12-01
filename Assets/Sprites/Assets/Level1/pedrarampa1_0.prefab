@@ -206,10 +206,7 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 8.641131, y: -2.9}
-      - {x: 6.930908, y: -2.57}
-      - {x: 8.581123, y: 1.86}
-      - {x: 7.4809804, y: 3.51}
+    - - {x: 7.4809804, y: 3.51}
       - {x: 4.1005373, y: 2.27}
       - {x: -3.4904573, y: -1.39}
       - {x: -6.5508585, y: -3.89}
@@ -256,18 +253,18 @@ MonoBehaviour:
   m_ShadowMesh:
     m_Mesh: {fileID: 0}
     m_LocalBounds:
-      m_Center: {x: -0.13484955, y: -2.1618195, z: 0}
-      m_Extent: {x: 8.815681, y: 4.9457703, z: 0}
+      m_Center: {x: -0.12802124, y: -2.184044, z: 0}
+      m_Extent: {x: 8.822464, y: 4.923546, z: 0}
     m_EdgeProcessing: 1
     m_TrimEdge: 0.6
     m_FlipX: 0
     m_FlipY: 0
-    m_InitialTrim: 0.6
+    m_InitialTrim: 0
   m_CastingOption: 1
   m_PreviousTrimEdge: 0.6
   m_PreviousEdgeProcessing: 1
   m_PreviousShadowCastingSource: 2
-  m_PreviousShadowShape2DSource: {fileID: 4588761311447048207}
+  m_PreviousShadowShape2DSource: {fileID: 8434688412507362801}
   references:
     version: 2
     RefIds:

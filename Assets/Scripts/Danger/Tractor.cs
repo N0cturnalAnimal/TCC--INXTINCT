@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Tractor : MonoBehaviour
 {
-    public Transform respawnPoint;
+    public Transform tractorSpawnPoint;
     private Vector3 originalPosition;
 
     public float movementLimit;
@@ -13,10 +13,14 @@ public class Tractor : MonoBehaviour
 
     public AudioSource deathAudio;
 
-    void Start()
+        void Awake()
     {
-        originalPosition = transform.position;
         rb = GetComponent<Rigidbody2D>();
+
+        if (tractorSpawnPoint != null)
+            originalPosition = tractorSpawnPoint.position;
+        else
+            originalPosition = transform.position;
     }
 
     void OnEnable()
